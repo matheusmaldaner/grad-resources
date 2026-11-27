@@ -1,8 +1,8 @@
-# Grad school application templates
+# Resources
 
 [![GitHub stars](https://img.shields.io/github/stars/matheusmaldaner/cv-template?style=social)](https://github.com/matheusmaldaner/cv-template/stargazers)
 
-Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Florida (Microsoft AI Frontiers, Carnegie Mellon). These are the templates I used for my fellowship and PhD applications: my CV, the emails and sheet I use to ask for recommendation letters, and the spreadsheet I track every application in.
+Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Florida (Microsoft AI Frontiers, Carnegie Mellon). Everything I used for my fellowship and PhD applications, free to copy.
 
 ⭐ Hit Star (top right) to get updates: I'm adding conferences and programs to apply to, and tips on personal statements.
 
