@@ -16,6 +16,7 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 
 | Template | What it is |
 |---|---|
+| [Recommendation letters](rec-letters/) | The emails I sent to ask for letters, and the sheet I give each recommender |
 | [Application tracker](application-tracker/) | The spreadsheet I used to track my PhD applications, deadlines, fee waivers and letters |
 
 ## AI agent
