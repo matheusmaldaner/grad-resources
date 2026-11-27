@@ -5,7 +5,7 @@ The CV format I've used for every fellowship and PhD application. Pick whichever
 | | How |
 |---|---|
 | **Google Doc** | [Make a copy](https://docs.google.com/document/d/1h1jBoEAi1v6T8ZOFR_viD9F9XpnHBmyXGAzvsQ3Z_Ec/copy) (read the "how to use" tab first) |
-| **Overleaf** | [Open in Overleaf](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/matheusmaldaner/cv-template/main/cv/resume.tex) (or upload [`resume.tex`](resume.tex)) |
+| **Overleaf** | [Open in Overleaf](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/matheusmaldaner/grad-resources/main/cv/resume.tex) (or upload [`resume.tex`](resume.tex)) |
 | **AI agent** | Paste the prompt below into Claude Code, Codex, Cursor or any coding agent |
 
 ## AI agent
@@ -14,7 +14,7 @@ Open your agent in an empty folder and paste this.
 
 ```text
 Build my academic CV from this template:
-https://raw.githubusercontent.com/matheusmaldaner/cv-template/main/cv/resume.html
+https://raw.githubusercontent.com/matheusmaldaner/grad-resources/main/cv/resume.html
 
 1. Download it into this folder as resume.html.
 2. Ask me to paste my current resume or CV (text, PDF or LinkedIn export).

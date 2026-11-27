@@ -1,6 +1,6 @@
 # Resources
 
-[![GitHub stars](https://img.shields.io/github/stars/matheusmaldaner/cv-template?style=social)](https://github.com/matheusmaldaner/cv-template/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/matheusmaldaner/grad-resources?style=social)](https://github.com/matheusmaldaner/grad-resources/stargazers)
 
 Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Florida (Microsoft AI Frontiers, Carnegie Mellon). Everything I used for my fellowship and PhD applications, free to copy.
 
