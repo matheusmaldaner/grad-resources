@@ -12,6 +12,12 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 | **Overleaf** | [Open in Overleaf](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/matheusmaldaner/cv-template/main/overleaf/resume.tex) (or upload [`overleaf/resume.tex`](overleaf/resume.tex)) |
 | **AI agent** | Paste the prompt below into Claude Code, Codex, Cursor or any coding agent |
 
+## More templates
+
+| Template | What it is |
+|---|---|
+| [Application tracker](application-tracker/) | The spreadsheet I used to track my PhD applications, deadlines, fee waivers and letters |
+
 ## AI agent
 
 Open your agent in an empty folder and paste this:
