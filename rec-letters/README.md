@@ -45,30 +45,6 @@ Sincerely,
 [Your name]
 ```
 
-### 3. After they say yes
-
-```text
-Subject: [Program] recommendation letters
-
-Hi [Name],
-
-Thank you so much again for agreeing to write for me, I really appreciate it! You should have just received the request from the [program] portal (due [date and time]), and the [second program] request will come separately (due [date]). You're welcome to use the same letter for both.
-
-I've attached my CV. In case it helps, here are a few things that would be great to highlight, since you saw most of them firsthand.
-
-- Research. [the project you did with them, and what came out of it]
-- How I work in a lab. Anything you noticed about how I took feedback, picked up new topics, and worked with the team.
-- Leadership. [one or two concrete numbers]
-- Giving back. [why it matters for this specific program]
-
-Please feel free to use as much or as little of this as you like. If it would save you time, I'm also happy to write a first draft you can edit.
-
-Thank you again!
-
-Sincerely,
-[Your name]
-```
-
 ## Tips
 
 - Ask at least 4 weeks before your first deadline, and send a friendly reminder about a week before.
