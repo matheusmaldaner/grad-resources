@@ -1,6 +1,6 @@
 # Recommendation letters
 
-How I ask for recommendation letters: the emails I actually sent, and the sheet I give each recommender so they can see every deadline and tick off each letter.
+How I ask for recommendation letters, with the emails I actually sent and the sheet I give each recommender so they can see every deadline and tick off each letter.
 
 | | How |
 |---|---|
