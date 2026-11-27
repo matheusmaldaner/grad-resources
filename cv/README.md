@@ -1,4 +1,4 @@
-# CV
+# CV/Resume
 
 The CV format I've used for every fellowship and PhD application. Pick whichever way you like to edit it.
 

@@ -8,9 +8,9 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 
 | Folder | What's inside |
 |---|---|
-| [CV](cv/) | The CV format I've used for every application, as a Google Doc, in Overleaf or built by an AI agent |
-| [Recommendation letters](rec-letters/) | The emails I sent to ask for letters, and the sheet I give each recommender |
-| [Application tracker](application-tracker/) | One row per program with deadlines, fees, fee waivers, letters and a checkbox for every step |
+| [CV/Resume](cv/) | My CV as a Google Doc, Overleaf or AI agent |
+| [Rec letters](rec-letters/) | Emails to ask and a sheet for recommenders |
+| [Application tracker](application-tracker/) | Deadlines, fees, waivers and letters |
 
 ## Coming soon
 
