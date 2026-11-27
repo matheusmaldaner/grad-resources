@@ -1,10 +1,18 @@
-# Resume
+# Grad school application templates
 
 [![GitHub stars](https://img.shields.io/github/stars/matheusmaldaner/cv-template?style=social)](https://github.com/matheusmaldaner/cv-template/stargazers)
 
-Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Florida (Microsoft AI Frontiers, Carnegie Mellon). This is the CV format I've used for my fellowship and PhD applications. Pick whichever way you like to edit it.
+Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Florida (Microsoft AI Frontiers, Carnegie Mellon). These are the templates I used for my fellowship and PhD applications: my CV, the emails and sheet I use to ask for recommendation letters, and the spreadsheet I track every application in.
 
 ⭐ Hit Star (top right) to get updates: I'm adding conferences and programs to apply to, and tips on personal statements.
+
+| Template | What it is |
+|---|---|
+| [CV](#cv) | The CV format I've used for every application: Google Doc, Overleaf or an AI agent |
+| [Recommendation letters](rec-letters/) | The emails I sent to ask for letters, and the sheet I give each recommender |
+| [Application tracker](application-tracker/) | One row per program: deadlines, fees, fee waivers, letters, a checkbox for every step |
+
+## CV
 
 | | How |
 |---|---|
@@ -12,14 +20,7 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 | **Overleaf** | [Open in Overleaf](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/matheusmaldaner/cv-template/main/overleaf/resume.tex) (or upload [`overleaf/resume.tex`](overleaf/resume.tex)) |
 | **AI agent** | Paste the prompt below into Claude Code, Codex, Cursor or any coding agent |
 
-## More templates
-
-| Template | What it is |
-|---|---|
-| [Recommendation letters](rec-letters/) | The emails I sent to ask for letters, and the sheet I give each recommender |
-| [Application tracker](application-tracker/) | The spreadsheet I used to track my PhD applications, deadlines, fee waivers and letters |
-
-## AI agent
+### AI agent
 
 Open your agent in an empty folder and paste this:
 
