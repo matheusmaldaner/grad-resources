@@ -1,6 +1,6 @@
 # Application tracker
 
-The sheet I used to track my PhD applications, with one row per program and a checkbox for every step.
+The sheet I used to track my PhD applications.
 
 | | How |
 |---|---|
