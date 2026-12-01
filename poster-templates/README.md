@@ -11,12 +11,12 @@ Four poster templates based on the layouts I used for 20+ poster presentations. 
 
 ## My posters
 
-The real files from posters I presented. Copy the layout and swap in your own work.
+The real files from posters I presented, plus a blank copy of each with the same layout.
 
-| Poster | Where | Preview |
-|---|---|---|
-| [MIRAGE](my-posters/mirage-cmu-42x36.pptx) | Carnegie Mellon, 42 x 36 in | ![](my-posters/previews/mirage-cmu-42x36.png) |
-| [DiffLogic on FPGAs](my-posters/difflogic-fpga-uf-48x36.pptx) | University of Florida, 48 x 36 in | ![](my-posters/previews/difflogic-fpga-uf-48x36.png) |
+| Poster | Where | Filled | Blank |
+|---|---|---|---|
+| MIRAGE | Carnegie Mellon, 42 x 36 in | [pptx](my-posters/mirage-cmu-42x36.pptx) ![](my-posters/previews/mirage-cmu-42x36.png) | [pptx](my-posters/mirage-blank-42x36.pptx) ![](my-posters/previews/mirage-blank-42x36.png) |
+| DiffLogic on FPGAs | University of Florida, 48 x 36 in | [pptx](my-posters/difflogic-fpga-uf-48x36.pptx) ![](my-posters/previews/difflogic-fpga-uf-48x36.png) | [pptx](my-posters/fpga-blank-48x36.pptx) ![](my-posters/previews/fpga-blank-48x36.png) |
 
 ## Tips
 
