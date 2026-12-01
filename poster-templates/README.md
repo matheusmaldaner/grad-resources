@@ -1,6 +1,6 @@
 # Research posters
 
-Four poster templates based on the layouts I used for 20+ poster presentations. Open one in PowerPoint, Keynote or Google Slides and replace the gray boxes with your figures.
+Poster templates based on the layouts I used for 20+ poster presentations. Open one in PowerPoint, Keynote or Google Slides and replace the gray boxes with your figures.
 
 | Template | Size | Preview |
 |---|---|---|

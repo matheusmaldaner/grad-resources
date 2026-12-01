@@ -11,7 +11,7 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 | [CV/Resume](cv/) | My CV as a Google Doc, Overleaf or AI agent |
 | [Asking for rec letters](asking-for-rec-letters/) | Emails to ask and a sheet for recommenders |
 | [Application tracker](application-tracker/) | Deadlines, fees, waivers and letters |
-| [Research posters](poster-templates/) | Four poster templates you can edit in PowerPoint |
+| [Poster templates](poster-templates/) | My real posters and blank templates you can edit in PowerPoint |
 
 ## Coming soon
 
