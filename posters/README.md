@@ -17,7 +17,6 @@ The real files from posters I presented. Copy the layout and swap in your own wo
 |---|---|---|
 | [MIRAGE](my-posters/mirage-cmu-42x36.pptx) | Carnegie Mellon, 42 x 36 in | ![](my-posters/previews/mirage-cmu-42x36.png) |
 | [DiffLogic on FPGAs](my-posters/difflogic-fpga-uf-48x36.pptx) | University of Florida, 48 x 36 in | ![](my-posters/previews/difflogic-fpga-uf-48x36.png) |
-| [InfoMax deconvolution](my-posters/infomax-deconvolution-uf-48x36.pptx) | University of Florida, 48 x 36 in | ![](my-posters/previews/infomax-deconvolution-uf-48x36.png) |
 
 ## Tips
 
