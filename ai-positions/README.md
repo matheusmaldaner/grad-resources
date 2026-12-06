@@ -21,7 +21,7 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
 
    ```text
    Set up the script and system prompt at
-   https://github.com/matheusmaldaner/grad-resources/tree/main/ai-positions
+   github.com/matheusmaldaner/grad-resources/tree/main/ai-positions
    to run every night and send me the openings that fit.
    If this is the first time running it, ask me for anything missing.
    Have me put my xAI API key in a .env file myself
