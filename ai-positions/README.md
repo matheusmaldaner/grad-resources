@@ -16,7 +16,7 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
 
 ## Option 2, let your agent do it (about $0.10 a run)
 
-1. Get an xAI API key at [console.x.ai](https://console.x.ai). The X search is billed per post it reads, and a run reads about 17 posts, so it comes out to about $0.10.
+1. Get an xAI API key at [console.x.ai](https://console.x.ai). The X search is billed per post it reads and a run reads about 17 posts, so it comes out to about $0.10.
 2. Run the script, which prints every post that announces an open position:
 
    ```bash
@@ -52,6 +52,6 @@ Posts:
 
 ## Tips
 
-- Reply or DM when the post invites it. A short note with one line on your most related project and a link to your CV works better than a long message.
-- Researchers going to a conference often post "we're hiring interns, come find me". Those are the easiest conversations to start.
+- Reply or DM when the post invites it, with one line on your most related project and a link to your CV.
+- Researchers going to a conference often post "we're hiring interns, come find me", so look for them at the booth or their poster.
 - Save the ones you apply to in a tracker ([mine is here](../application-tracker/)).
