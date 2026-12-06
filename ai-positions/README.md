@@ -29,9 +29,9 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
    Never ask me to paste the key into this chat.
    ```
 
-Or run it yourself. Put `XAI_API_KEY=your_key` in a `.env` file next to the script (it is gitignored) and run `python3 find_positions.py --days 2`, then give the output to a chatbot with the system prompt below.
-
 ### The system prompt
+
+It runs [find_positions.py](find_positions.py) to pull the posts from X, then screens them.
 
 ```text
 You screen research job posts for this person:
@@ -39,7 +39,9 @@ You screen research job posts for this person:
 what you will be doing next year, your work authorization,
 the months you are free, your research topics]
 
-I will send you posts from X. For each opening in them
+Run find_positions.py from the ai-positions folder of
+github.com/matheusmaldaner/grad-resources
+to get the newest posts from X. For each opening in them
 (a roundup post can hold several, judge each role separately):
 1. Fit: high if it matches my research topics,
    medium for nearby ML research,
