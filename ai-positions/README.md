@@ -20,10 +20,12 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
 2. Send this to whatever agent you use (Claude Code, Muse, Dot, Claude Duet and so on):
 
    ```text
-   Check the script and system prompt at
+   Set up the script and system prompt at
    https://github.com/matheusmaldaner/grad-resources/tree/main/ai-positions
-   and run it every night with my xAI API key: [your key]
-   Send me the openings that fit. If anything is missing, ask me explicitly.
+   to run every night and send me the openings that fit.
+   If this is the first time running it, ask me for anything missing and tell me
+   where to safely store my xAI API key so the script can read it as XAI_API_KEY.
+   Never ask me to paste the key into this chat.
    ```
 
 Or run it yourself with `export XAI_API_KEY=your_key` and `python3 find_positions.py --days 2`, then give the output to a chatbot with the system prompt below.
