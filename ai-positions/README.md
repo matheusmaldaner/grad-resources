@@ -17,16 +17,16 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
 ## Option 2, let your agent do it (about $0.10 a run)
 
 1. Get an xAI API key at [console.x.ai](https://console.x.ai). The X search is billed per post it reads and a run reads about 17 posts, so it comes out to about $0.10.
-2. Run the script, which prints every post that announces an open position:
+2. Send this to whatever agent you use (Claude Code, Muse, Dot, Claude Duet and so on):
 
-   ```bash
-   export XAI_API_KEY=your_key
-   python3 find_positions.py --days 2
+   ```text
+   Check the script and system prompt at
+   https://github.com/matheusmaldaner/grad-resources/tree/main/ai-positions
+   and run it every night with my xAI API key: [your key]
+   Send me the openings that fit. If anything is missing, ask me explicitly.
    ```
 
-3. Set the system prompt below in whatever agent or chatbot you use (with your own details filled in), then send it the script's output as your message.
-
-If you use an agent that can run code and schedule tasks (Claude Code, Muse, Dot, Claude Duet and so on), just give it this README and your key and ask it to run it every night and send you the results.
+Or run it yourself with `export XAI_API_KEY=your_key` and `python3 find_positions.py --days 2`, then give the output to a chatbot with the system prompt below.
 
 ### The system prompt
 
