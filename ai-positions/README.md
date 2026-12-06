@@ -1,6 +1,6 @@
 # Find AI research internships on X
 
-Researchers at AI labs often announce their internships on X themselves, sometimes with no link at all. This folder has the searches I run every night to catch them, a prompt that checks each one against your profile, and a checklist for reading a listing fast.
+Researchers at AI labs often announce their internships on X themselves, sometimes with no link at all. This folder has the searches I run every night to catch them and a prompt that checks each one against your profile.
 
 ## Option 1, scroll it yourself (free)
 
@@ -49,18 +49,6 @@ the eligibility quote, one line on why, and the link.
 Posts:
 [paste the script output here]
 ```
-
-## Reading a listing in 30 seconds
-
-Before you write a single word, check these, in this order:
-
-1. **Degree.** "Currently pursuing a PhD" means a master's student can't apply, even if everything else fits.
-2. **Graduation window.** Many internships require you to still be a student after the internship, for example graduating in Fall 2027 or later.
-3. **Work authorization.** Look for "must be authorized to work in" and whether they sponsor visas or CPT.
-4. **Dates and location.** Start month, length, and whether it's onsite.
-5. **Deadline.** Most are rolling, so earlier is better.
-
-If a listing fails one of these, move on. If a post has no link, reply to it or check the lab's careers page for the same title.
 
 ## Tips
 
