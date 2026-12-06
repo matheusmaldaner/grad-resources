@@ -28,7 +28,7 @@ python3 find_positions.py --days 2
 
 If you use an agent that can run code and schedule tasks (Claude Code, Muse, Dot, Claude Duet and so on), just give it this README and your key and ask it to run it every night and send you the results.
 
-### The prompt
+### The system prompt
 
 ```text
 You screen research job posts for this person:
