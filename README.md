@@ -12,7 +12,7 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 | [Asking for rec letters](asking-for-rec-letters/) | Emails to ask and a sheet for recommenders |
 | [Application tracker](application-tracker/) | Deadlines, fees, waivers and letters |
 | [Poster templates](poster-templates/) | My real posters and blank templates you can edit in PowerPoint |
-| [AI research internships](ai-positions/) | The X searches and prompt I use every night to find openings |
+| [AI research internships](finding-ai-internships/) | The X searches and prompt I use every night to find openings |
 
 ## Coming soon
 

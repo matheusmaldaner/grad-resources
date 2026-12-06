@@ -21,7 +21,7 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
 
    ```text
    Set up the script and system prompt at
-   github.com/matheusmaldaner/grad-resources/tree/main/ai-positions
+   github.com/matheusmaldaner/grad-resources/tree/main/finding-ai-internships
    to run every night and send me the openings that fit.
    If this is the first time running it, ask me for anything missing.
    Have me put my xAI API key in a .env file myself
@@ -39,7 +39,7 @@ You screen research job posts for this person:
 what you will be doing next year, your work authorization,
 the months you are free, your research topics]
 
-Run find_positions.py from the ai-positions folder of
+Run find_positions.py from the finding-ai-internships folder of
 github.com/matheusmaldaner/grad-resources
 to get the newest posts from X. For each opening in them
 (a roundup post can hold several, judge each role separately):
