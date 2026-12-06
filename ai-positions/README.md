@@ -23,12 +23,13 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
    Set up the script and system prompt at
    https://github.com/matheusmaldaner/grad-resources/tree/main/ai-positions
    to run every night and send me the openings that fit.
-   If this is the first time running it, ask me for anything missing and tell me
-   where to safely store my xAI API key so the script can read it as XAI_API_KEY.
+   If this is the first time running it, ask me for anything missing.
+   Have me put my xAI API key in a .env file myself
+   (XAI_API_KEY=my_key) and load it from there.
    Never ask me to paste the key into this chat.
    ```
 
-Or run it yourself with `export XAI_API_KEY=your_key` and `python3 find_positions.py --days 2`, then give the output to a chatbot with the system prompt below.
+Or run it yourself. Put `XAI_API_KEY=your_key` in a `.env` file next to the script (it is gitignored) and run `python3 find_positions.py --days 2`, then give the output to a chatbot with the system prompt below.
 
 ### The system prompt
 

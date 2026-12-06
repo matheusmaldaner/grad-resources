@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # searches X for AI research internships posted in the last few days and prints them as JSON
-# needs an xAI API key (console.x.ai): export XAI_API_KEY=...
+# needs an xAI API key (console.x.ai): put XAI_API_KEY=... in a .env file next to this script, or export it
 # usage: python3 find_positions.py [--days 2]
 import argparse, datetime, json, os, re, sys, urllib.request
 
@@ -17,11 +17,22 @@ QUERIES = [
 ]
 
 
+def load_env():
+    # reads KEY=value lines from a .env next to this script, without overriding the shell
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    if os.path.exists(p):
+        for line in open(p):
+            k, _, v = line.strip().partition("=")
+            if k and not k.startswith("#") and v:
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=2)
     a = ap.parse_args()
-    key = os.environ.get("XAI_API_KEY") or sys.exit("set XAI_API_KEY first")
+    load_env()
+    key = os.environ.get("XAI_API_KEY") or sys.exit("put XAI_API_KEY=... in a .env file next to this script first")
     since = (datetime.date.today() - datetime.timedelta(days=a.days)).isoformat()
     qs = "\n".join(f"{i + 1}. (limit {n}) {q.format(since=since)}" for i, (q, n) in enumerate(zip(QUERIES, LIMITS)))
     prompt = ("Call x_keyword_search once for each query below, with exactly the limit given and mode Latest, and nothing else. "
