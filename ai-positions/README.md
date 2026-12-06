@@ -1,6 +1,6 @@
 # Find AI research internships on X
 
-Researchers at AI labs often announce their internships on X themselves, sometimes with no link at all. This folder has the searches I run every night to catch them and a prompt that checks each one against your profile.
+Researchers at AI labs often announce their internships on X themselves, sometimes with no link at all.
 
 ## Option 1, scroll it yourself (free)
 
