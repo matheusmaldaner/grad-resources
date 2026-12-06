@@ -19,10 +19,10 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
 1. Get an xAI API key at [console.x.ai](https://console.x.ai). The X search is billed per post it reads, and a run reads about 17 posts, so it comes out to about $0.10.
 2. Run the script, which prints every post that announces an open position:
 
-```bash
-export XAI_API_KEY=your_key
-python3 find_positions.py --days 2
-```
+   ```bash
+   export XAI_API_KEY=your_key
+   python3 find_positions.py --days 2
+   ```
 
 3. Paste the output and the prompt below into whatever agent or chatbot you use, with your own details filled in.
 
