@@ -4,7 +4,7 @@ Researchers at AI labs often announce their internships on X themselves, sometim
 
 ## Option 1, scroll it yourself (free)
 
-Search X with these, sorted by Latest, and change the topics to your own area:
+Search X with these (sorted by Latest) and change the topics to your own area:
 
 ```text
 ("research intern" OR "student researcher" OR predoc OR residency) 2027 (agents OR evals OR LLM) -filter:replies
@@ -44,7 +44,7 @@ For each opening in the posts below (a roundup post can hold several, judge each
 3. Skip posts from people looking for a job themselves.
 
 Reply with a list, best fit first: org, role, location, deadline, fit,
-the eligibility quote, one line on why, and the link.
+the eligibility quote, one line on why and the link.
 
 Posts:
 [paste the script output here]
