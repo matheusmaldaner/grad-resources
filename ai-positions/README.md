@@ -24,7 +24,7 @@ The last one is an account that posts a daily roundup of who is hiring at AI lab
    python3 find_positions.py --days 2
    ```
 
-3. Paste the output and the prompt below into whatever agent or chatbot you use, with your own details filled in.
+3. Set the system prompt below in whatever agent or chatbot you use (with your own details filled in), then send it the script's output as your message.
 
 If you use an agent that can run code and schedule tasks (Claude Code, Muse, Dot, Claude Duet and so on), just give it this README and your key and ask it to run it every night and send you the results.
 
@@ -35,7 +35,7 @@ You screen research job posts for this person:
 [your degree and graduation date, what you will be doing next year,
 your work authorization, the months you are free, your research topics]
 
-For each opening in the posts below (a roundup post can hold several, judge each role separately):
+I will send you posts from X. For each opening in them (a roundup post can hold several, judge each role separately):
 1. Fit: high if it matches my research topics, medium for nearby ML research,
    drop it if it is not a research role or is unrelated.
 2. Eligibility: open the linked listing and quote its eligibility sentence word for word.
@@ -45,13 +45,10 @@ For each opening in the posts below (a roundup post can hold several, judge each
 
 Reply with a list, best fit first: org, role, location, deadline, fit,
 the eligibility quote, one line on why and the link.
-
-Posts:
-[paste the script output here]
 ```
 
 ## Tips
 
-- Reply or DM when the post invites it, with one line on your most related project and a link to your CV.
-- Researchers going to a conference often post "we're hiring interns, come find me", so look for them at the booth or their poster.
-- Save the ones you apply to in a tracker ([mine is here](../application-tracker/)).
+- Reply or DM with one line on your closest project and your CV.
+- If they're at a conference, find them at their booth or poster.
+- Track what you apply to ([my tracker](../application-tracker/)).
