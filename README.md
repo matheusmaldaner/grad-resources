@@ -23,3 +23,4 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 Made by [Matheus Kunzler Maldaner](https://matheus.wiki) ([X](https://x.com/matheusmaldaner), [Instagram](https://instagram.com/matheusresearch), [TikTok](https://www.tiktok.com/@matheusresearch)). Suggestions welcome, open an issue.
 
 MIT License
+
