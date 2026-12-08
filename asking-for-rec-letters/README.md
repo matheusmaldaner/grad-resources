@@ -51,3 +51,4 @@ Sincerely,
 - Register recommenders in each portal the same day they say yes, so the upload links reach them early.
 - Waive your right to see the letters. Committees trust waived letters more.
 - Send a thank-you note, and tell them where you end up.
+
