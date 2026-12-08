@@ -6,3 +6,4 @@ The sheet I used to track my PhD applications.
 |---|---|
 | **Google Sheets** | [Make a copy](https://docs.google.com/spreadsheets/d/1lgtIFIM4JhvkYQwHmU5OBFaimceRYXXngssvf1gF2FQ/copy) (read the "Start here" tab first) |
 | **Excel** | Download [`phd-application-tracker.xlsx`](phd-application-tracker.xlsx) |
+
