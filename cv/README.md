@@ -27,3 +27,4 @@ https://raw.githubusercontent.com/matheusmaldaner/grad-resources/main/cv/resume.
    otherwise tell me to open it in a browser and Save as PDF).
 7. Show me the result and ask what to change.
 ```
+
