@@ -25,4 +25,3 @@ The real files from posters I presented, plus a blank copy of each with the same
 - Check the size your venue asks for before printing and change it in Design > Slide Size
 - Add a QR code to your GitHub, arXiv or website in a corner
 - Take a picture with your poster
-
