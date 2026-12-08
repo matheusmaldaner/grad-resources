@@ -13,6 +13,7 @@ Hi, I'm Matheus, an NSF GRFP Fellow and AI researcher at the University of Flori
 | [Application tracker](application-tracker/) | Deadlines, fees, waivers and letters |
 | [Poster templates](poster-templates/) | My real posters and blank templates you can edit in PowerPoint |
 | [AI research internships](finding-ai-internships/) | The X searches and prompt I use every night to find openings |
+| [Personal website](personal-website/) | Make your own site for free on GitHub Pages, with a prompt any AI can follow |
 
 ## Coming soon
 
