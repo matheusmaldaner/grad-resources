@@ -63,4 +63,3 @@ and the link.
 - Reply or DM with one line on your closest project and your CV.
 - If they're at a conference, find them at their booth or poster.
 - Track what you apply to ([my tracker](../application-tracker/)).
-
